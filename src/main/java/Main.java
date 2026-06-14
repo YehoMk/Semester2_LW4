@@ -16,8 +16,6 @@ public class Main {
 
             // Виведення даних
             System.out.println(text);
-        } catch (IllegalArgumentException e) {
-            System.err.println("Помилка задання тексту: " + e.getMessage());
         } catch (Exception e) {
             System.err.println("Помилка: " + e.getMessage());
         }

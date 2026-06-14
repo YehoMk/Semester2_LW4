@@ -1,5 +1,5 @@
 /**
- * Клас пунктуації, що є лементом речення
+ * Клас пунктуації, що є елементом речення
  */
 public class Punctuation implements SentenceElement{
     private char punctuation;

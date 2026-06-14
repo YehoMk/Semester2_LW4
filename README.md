@@ -23,4 +23,4 @@
 
 ---
 
-Відео захисту:
+Відео захисту: https://www.youtube.com/watch?v=4lt2sgQB6eE
